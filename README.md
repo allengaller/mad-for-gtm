@@ -1,8 +1,8 @@
-# mad-for-web-site
+# mad-for-gtm
 
 MAD（My Apex Destination）的对外介绍页（GTM 落地页）。纯静态 HTML + CSS，零构建链，GitHub Pages 托管。
 
-- 线上：https://allengaller.github.io/mad-for-web-site/
+- 线上：https://allengaller.github.io/mad-for-gtm/
 - 产品与文档：https://github.com/allengaller/mad-for-web
 - 在线 Demo：https://allengaller.github.io/mad-for-web/
 
